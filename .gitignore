@@ -205,3 +205,27 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# Environment Variables (Secrets)
+.env
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Database Data
+database/internmatch.db
+*.db
+*.sqlite3
+
+# Python Caches
+__pycache__/
+*.py[cod]
+
+# User Uploads
+static/uploads/
+
+# Editor files
+.vscode/
+.idea/
+
